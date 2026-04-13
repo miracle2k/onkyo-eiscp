@@ -1,0 +1,61 @@
+description: NET Keyboard(for Network Control Only)
+name: keyboard
+values:
+  ll:
+    description: "waiting Keyboard Input\nll -> category\n 00: Off ( Exit Keyboard\
+      \ Input )\n 01: User Name\n 02: Password\n 03: Artist Name\n 04: Album Name\n\
+      \ 05: Song Name\n 06: Station Name\n 07: Tag Name\n 08: Artist or Song\n 09:\
+      \ Episode Name\n 0A: Pin Code (some digit Number [0-9])\n 0B: User Name (available\
+      \ ISO 8859-1 character set)\n 0C: Password (available ISO 8859-1 character set)\n\
+      \ 0D: URL"
+    models: &id001
+    - DHC-60.5
+    - DHC-80.3
+    - DTR-20.3
+    - DTR-20.4
+    - DTR-30.3
+    - DTR-30.4
+    - DTR-30.5
+    - DTR-40.3
+    - DTR-40.4
+    - DTR-40.5
+    - DTR-50.3
+    - DTR-50.4
+    - DTR-50.5
+    - DTR-60.5
+    - DTR-70.3
+    - DTR-70.4
+    - DTR-80.3
+    - HT-RC550
+    - HT-RC560
+    - PR-SC5509
+    - TX-NR1009
+    - TX-NR1010
+    - TX-NR3009
+    - TX-NR3010
+    - TX-NR414
+    - TX-NR5009
+    - TX-NR5010
+    - TX-NR509
+    - TX-NR515
+    - TX-NR515AE
+    - TX-NR525
+    - TX-NR579
+    - TX-NR609
+    - TX-NR616
+    - TX-NR616AE
+    - TX-NR626
+    - TX-NR709
+    - TX-NR717
+    - TX-NR727
+    - TX-NR809
+    - TX-NR818
+    - TX-NR818AE
+    - TX-NR828
+    - TX-NR929
+    name: ll
+  nnnnnnnnn:
+    description: 'set Keyboard Input letter
+
+      "nnnnnnnn" is variable-length, 128 Unicode letters [UTF-8 encoded] max'
+    models: *id001

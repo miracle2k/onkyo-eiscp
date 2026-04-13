@@ -1,0 +1,14 @@
+description: DAB Bit Rate and Stereo/Mono Info
+name: dab-bit-rate-and-stereo-mono-info
+values:
+  QSTN:
+    description: gets DAB Bit Rate and Stereo/Mono Status
+    models: []
+    name: query
+  nnnnkbpsS:
+    description: 'DAB Bit Rate and Stereo/Mono Status
+
+      "nnnn" Bit Rate, "kbps" Unit, "S" Status ("S" Stereo, "M" Mono)
+
+      Ex: DBR080kbpsS'
+    models: []

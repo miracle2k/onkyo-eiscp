@@ -1,0 +1,11 @@
+description: Graphics Equalizer Operation Command
+name: graphics-equalizer
+values:
+  POWER:
+    description: POWER ON/OFF
+    models: []
+    name: power
+  PRESET:
+    description: PRESET
+    models: []
+    name: preset

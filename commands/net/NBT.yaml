@@ -1,0 +1,21 @@
+description: Bluetooth(Internal) Operation Command
+name: bluetooth-internal
+values:
+  CLEAR:
+    description: CLEAR PAIRING INFORMATION
+    models: &id001
+    - DHC-60.5
+    - DTR-30.5
+    - DTR-40.5
+    - DTR-50.5
+    - DTR-60.5
+    - HT-RC560
+    - TX-NR626
+    - TX-NR727
+    - TX-NR828
+    - TX-NR929
+    name: clear
+  PAIRING:
+    description: PAIRING
+    models: *id001
+    name: pairing

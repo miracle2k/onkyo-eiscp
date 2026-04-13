@@ -1,0 +1,59 @@
+description: NET Popup Message(for Network Control Only)
+name: popup-message
+values:
+  xaaa...aaaybbb...bbb:
+    description: "x -> Popup Display Type\n 'T': Popup text is top\n 'B': Popup text\
+      \ is bottom\n 'L': Popup text is list format\n\naaa...aaa -> Popup Title, Massage\n\
+      \ when x = 'T' or 'B'\n    Top Title [0x00] Popup Title [0x00] Popup Message\
+      \ [0x00]\n    (variable-length Unicode letter [UTF-8 encoded] )\n\n when x =\
+      \ 'L'\n    Top Title [0x00] Item Title 1 [0x00] Item Parameter 1 [0x00] ...\
+      \ [0x00] Item Title 6 [0x00] Item Parameter 6 [0x00]\n    (variable-length Unicode\
+      \ letter [UTF-8 encoded] )\n\ny -> Cursor Position on button\n '0' : Button\
+      \ is not Displayed\n '1' : Cursor is on the button 1\n '2' : Cursor is on the\
+      \ button 2\n\nbbb...bbb -> Text of Button\n    Text of Button 1 [0x00] Text\
+      \ of Button 2 [0x00]\n    (variable-length Unicode letter [UTF-8 encoded] )"
+    models:
+    - DHC-60.5
+    - DHC-80.3
+    - DTR-20.3
+    - DTR-20.4
+    - DTR-30.3
+    - DTR-30.4
+    - DTR-30.5
+    - DTR-40.3
+    - DTR-40.4
+    - DTR-40.5
+    - DTR-50.3
+    - DTR-50.4
+    - DTR-50.5
+    - DTR-60.5
+    - DTR-70.3
+    - DTR-70.4
+    - DTR-80.3
+    - HT-RC550
+    - HT-RC560
+    - PR-SC5509
+    - TX-NR1009
+    - TX-NR1010
+    - TX-NR3009
+    - TX-NR3010
+    - TX-NR414
+    - TX-NR5009
+    - TX-NR5010
+    - TX-NR509
+    - TX-NR515
+    - TX-NR515AE
+    - TX-NR525
+    - TX-NR579
+    - TX-NR609
+    - TX-NR616
+    - TX-NR616AE
+    - TX-NR626
+    - TX-NR709
+    - TX-NR717
+    - TX-NR727
+    - TX-NR809
+    - TX-NR818
+    - TX-NR818AE
+    - TX-NR828
+    - TX-NR929

@@ -1,0 +1,42 @@
+description: '[e-onkyo] Exe Download Contents'
+name: e-onkyo-exe-download-contents
+values:
+  CMPALL:
+    description: Complete download all items
+    models: []
+    name: cmpall
+  DALLnn:
+    description: 'Downloading
+
+      nn : Progress (%) (00-99 [digits])'
+    models: []
+    name: dallnn
+  FAIL:
+    description: Download Failed
+    models: []
+    name: fail
+  INDx:
+    description: 'Specify index of order number.
+
+      x ;
+
+      "*" Download all songs
+
+      "#" Reserved'
+    models: []
+    name: indx
+  QSTN:
+    description: gets Download status
+    models:
+    - TX-8470
+    name: query
+  SALLnn:
+    description: 'Suspending
+
+      nn : Progress (%) (00-99 [digits])'
+    models: []
+    name: sallnn
+  STEADY:
+    description: download Steadied
+    models: []
+    name: steady

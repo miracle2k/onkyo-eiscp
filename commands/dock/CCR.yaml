@@ -1,0 +1,143 @@
+description: CD-R Recorder Operation Command
+name: cd-r-recorder
+values:
+  '1':
+    description: '1'
+    models: &id001
+    - DTC-9.8
+    - DTR-4.6
+    - DTR-5.6
+    - DTR-5.8
+    - DTR-6.6
+    - DTR-6.8
+    - DTR-7.6
+    - DTR-7.7
+    - DTR-7.8
+    - DTR-8.8
+    - DTX-5.8
+    - DTX-7.7
+    - DTX-7.8
+    - DTX-8.8
+    - PR-SC885
+    - TX-NA905
+    - TX-NR905
+    - TX-SA805
+    - TX-SA875
+    - TX-SR703
+    - TX-SR705
+    - TX-SR803
+    - TX-SR804
+    - TX-SR805
+    - TX-SR875
+    name: '1'
+  10/0:
+    description: 10/0
+    models: *id001
+    name: 10-0
+  '2':
+    description: '2'
+    models: *id001
+    name: '2'
+  '3':
+    description: '3'
+    models: *id001
+    name: '3'
+  '4':
+    description: '4'
+    models: *id001
+    name: '4'
+  '5':
+    description: '5'
+    models: *id001
+    name: '5'
+  '6':
+    description: '6'
+    models: *id001
+    name: '6'
+  '7':
+    description: '7'
+    models: *id001
+    name: '7'
+  '8':
+    description: '8'
+    models: *id001
+    name: '8'
+  '9':
+    description: '9'
+    models: *id001
+    name: '9'
+  CLEAR:
+    description: CLEAR
+    models: *id001
+    name: clear
+  DISP:
+    description: DISPLAY
+    models: *id001
+    name: disp
+  FF:
+    description: FF
+    models: *id001
+    name: ff
+  MEMORY:
+    description: MEMORY
+    models: *id001
+    name: memory
+  OP/CL:
+    description: OPEN/CLOSE
+    models: *id001
+    name: op-cl
+  P.MODE:
+    description: PLAY MODE
+    models: *id001
+    name: p-mode
+  PAUSE:
+    description: PAUSE
+    models: *id001
+    name: pause
+  PLAY:
+    description: PLAY
+    models: *id001
+    name: play
+  POWER:
+    description: POWER ON/OFF
+    models: *id001
+    name: power
+  RANDOM:
+    description: RANDOM
+    models: *id001
+    name: random
+  REC:
+    description: REC
+    models: *id001
+    name: rec
+  REPEAT:
+    description: REPEAT
+    models: *id001
+    name: repeat
+  REW:
+    description: REW
+    models: *id001
+    name: rew
+  SCROLL:
+    description: SCROLL
+    models: *id001
+    name: scroll
+  SKIP.F:
+    description: '>>I'
+    models: *id001
+    name: skip-f
+  SKIP.R:
+    description: I<<
+    models: *id001
+    name: skip-r
+  STBY:
+    description: STANDBY
+    models: *id001
+    name: stby
+  STOP:
+    description: STOP
+    models: *id001
+    name: stop
+  nn/nnn:
+    description: --/---
+    models: *id001

@@ -1,0 +1,11 @@
+description: DAB Bit Error Rate Info
+name: dab-bit-error-rate-info
+values:
+  QSTN:
+    description: gets DAB Bit Error Rate
+    models: []
+    name: query
+  nnn{xx}{xx}{xx}{xx}x:
+    description: "DAB Bit Error Rate\n\"nnn\" Value (\"000\" - \"100\")\n\"xxxxxxxxx\"\
+      \ Rating (9 digits)\n 080 or more: Excellent, 079~050: Good, 049 or less: Poor"
+    models: []

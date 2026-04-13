@@ -1,0 +1,7 @@
+description: NET/USB Remove Favorite List
+name: usb-remove-favorite-list
+values:
+  ? - 1
+    - 40
+  : description: Remove Item from Favorite List ( In hexadecimal representation)
+    models: []

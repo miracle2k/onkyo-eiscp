@@ -1,0 +1,10 @@
+description: Multiroom Speaker Setting Command
+name: multiroom-speaker-setting
+values:
+  iaa:
+    description: 'i: zone id
+
+      aa: channel                        ex.:MSS1FL      (ST/FL/FR)'
+    models:
+    - TX-8470
+    name: iaa

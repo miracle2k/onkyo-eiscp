@@ -1,0 +1,80 @@
+description: iPod Mode Change (with USB Connection Only)
+name: ipod-mode-change
+values:
+  EXT:
+    description: Extend Mode(If available)
+    models: &id001
+    - DHC-80.3
+    - DTR-20.3
+    - DTR-20.4
+    - DTR-30.3
+    - DTR-30.4
+    - DTR-40.3
+    - DTR-40.4
+    - DTR-50.3
+    - DTR-50.4
+    - DTR-70.3
+    - DTR-70.4
+    - DTR-80.3
+    - PR-SC5509
+    - TX-NR1009
+    - TX-NR1010
+    - TX-NR3009
+    - TX-NR3010
+    - TX-NR414
+    - TX-NR5009
+    - TX-NR5010
+    - TX-NR509
+    - TX-NR515
+    - TX-NR515AE
+    - TX-NR579
+    - TX-NR609
+    - TX-NR616
+    - TX-NR616AE
+    - TX-NR709
+    - TX-NR717
+    - TX-NR809
+    - TX-NR818
+    - TX-NR818AE
+    name: ext
+  QSTN:
+    description: gets iPod Mode Status
+    models: *id001
+    name: query
+  STD:
+    description: Standard Mode
+    models: *id001
+    name: std
+  VDC:
+    description: Video Contents in Extended Mode
+    models:
+    - DHC-80.3
+    - DTR-20.4
+    - DTR-30.3
+    - DTR-30.4
+    - DTR-40.3
+    - DTR-40.4
+    - DTR-50.3
+    - DTR-50.4
+    - DTR-70.3
+    - DTR-70.4
+    - DTR-80.3
+    - PR-SC5509
+    - TX-NR1009
+    - TX-NR1010
+    - TX-NR3009
+    - TX-NR3010
+    - TX-NR5009
+    - TX-NR5010
+    - TX-NR515
+    - TX-NR515AE
+    - TX-NR579
+    - TX-NR609
+    - TX-NR616
+    - TX-NR616AE
+    - TX-NR709
+    - TX-NR717
+    - TX-NR809
+    - TX-NR818
+    - TX-NR818AE
+    name: vdc

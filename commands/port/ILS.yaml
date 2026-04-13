@@ -1,0 +1,41 @@
+description: iPod List Info (Universal Port Dock Extend Mode Only)
+name: ipod-list-info
+values:
+  tlpnnnnnnnnnn:
+    description: "iPod List Info\nt ->Information Type (A : ASCII letter, C : Cursor\
+      \ Info)\nwhen t = A,\n  l ->Line Info (0-9 : 1st to 10th Line)\n  nnnnnnnnn:Listed\
+      \ data (variable-length, 64 letters max ASCII letter only)\n  p ->Property (-\
+      \ : no)\nwhen t = C,\n  l ->Cursor Position (0-9 : 1st to 10th Line, - : No\
+      \ Cursor)\n  p ->Update Type (P : Page Information Update ( Page Clear or Disable\
+      \ List Info) , C : Cursor Position Update)"
+    models:
+    - DHC-40.2
+    - DHC-80.2
+    - DHC-80.3
+    - DTR-20.2
+    - DTR-20.3
+    - DTR-30.2
+    - DTR-30.3
+    - DTR-40.2
+    - DTR-40.3
+    - DTR-50.2
+    - DTR-50.3
+    - DTR-70.2
+    - DTR-70.3
+    - DTR-80.2
+    - DTR-80.3
+    - PR-SC5508
+    - PR-SC5509
+    - TX-NR1008
+    - TX-NR1009
+    - TX-NR3008
+    - TX-NR3009
+    - TX-NR5008
+    - TX-NR5009
+    - TX-NR509
+    - TX-NR579
+    - TX-NR609
+    - TX-NR708
+    - TX-NR709
+    - TX-NR808
+    - TX-NR809

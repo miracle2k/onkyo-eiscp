@@ -1,0 +1,105 @@
+description: NET Update Information (for Network Control Only)
+name: update-information
+values:
+  AA:
+    description: "AA : Update Information Type\n 00 : No update information, 01 :\
+      \ Has Update Information, 02 : Should show information by automatic,"
+    models:
+    - DRC-R1.3
+    - DRX-3.3
+    - DRX-3.4
+    - DRX-4.3
+    - DRX-5.3
+    - DRX-5.4
+    - DRX-7.3
+    - DRX-8.4
+    - DRX-R1.3
+    - DTM-7.4
+    - TX-8390
+    - TX-NR5100
+    - TX-NR6050
+    - TX-NR6100
+    - TX-NR696
+    - TX-NR7100
+    - TX-NR797
+    - TX-RZ30
+    - TX-RZ3400
+    - TX-RZ50
+    - TX-RZ70
+    - TX-RZ740
+    - TX-RZ840
+    name: aa
+  AAnnn...nnn:
+    description: "NET/USB Update Information\nAA : Update Information Type\n 00 :\
+      \ No update information, 01 : Has Update Information, 02 : Should show information\
+      \ by automatic,\nnnn...nnn : Character of update information file path (variable-length,\
+      \ Unicode letters [UTF-8 encoded])"
+    models:
+    - DRC-R1.1
+    - DRC-R1.3
+    - DRX-2.1
+    - DRX-3.1
+    - DRX-3.3
+    - DRX-3.4
+    - DRX-4.3
+    - DRX-5.3
+    - DRX-5.4
+    - DRX-7.1
+    - DRX-7.3
+    - DRX-8.4
+    - DRX-R1.1
+    - DRX-R1.3
+    - DTM-7
+    - DTM-7.4
+    - TX-8270
+    - TX-8390
+    - TX-NR474
+    - TX-NR5100
+    - TX-NR575
+    - TX-NR575E
+    - TX-NR6050
+    - TX-NR6100
+    - TX-NR676
+    - TX-NR676E
+    - TX-NR696
+    - TX-NR7100
+    - TX-NR777
+    - TX-NR797
+    - TX-RZ30
+    - TX-RZ3400
+    - TX-RZ50
+    - TX-RZ620
+    - TX-RZ70
+    - TX-RZ720
+    - TX-RZ740
+    - TX-RZ820
+    - TX-RZ840
+    - TX-RZ920
+  QSTN:
+    description: gets Update Information
+    models:
+    - DRC-R1.3
+    - DRX-3.3
+    - DRX-3.4
+    - DRX-4.3
+    - DRX-5.3
+    - DRX-5.4
+    - DRX-7.3
+    - DRX-8.4
+    - DRX-R1.3
+    - DTM-7.4
+    - TX-8390
+    - TX-8470
+    - TX-NR5100
+    - TX-NR6050
+    - TX-NR6100
+    - TX-NR696
+    - TX-NR7100
+    - TX-NR797
+    - TX-RZ30
+    - TX-RZ3400
+    - TX-RZ50
+    - TX-RZ70
+    - TX-RZ740
+    - TX-RZ840
+    name: query

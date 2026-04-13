@@ -1,0 +1,552 @@
+description: DVD Player Operation Command (via RIHD only after TX-NR509)
+name: dvd-player
+values:
+  '1':
+    description: '1'
+    models: &id001
+    - DHC-40.1
+    - DHC-40.2
+    - DHC-60.5
+    - DHC-60.7
+    - DHC-80.1
+    - DHC-80.2
+    - DHC-80.3
+    - DHC-80.6
+    - DHC-9.9
+    - DTC-9.8
+    - DTR-20.1
+    - DTR-20.2
+    - DTR-20.3
+    - DTR-20.4
+    - DTR-20.7
+    - DTR-30.1
+    - DTR-30.2
+    - DTR-30.3
+    - DTR-30.4
+    - DTR-30.5
+    - DTR-30.6
+    - DTR-30.7
+    - DTR-4.6
+    - DTR-4.9
+    - DTR-40.1
+    - DTR-40.2
+    - DTR-40.3
+    - DTR-40.4
+    - DTR-40.5
+    - DTR-40.6
+    - DTR-40.7
+    - DTR-5.6
+    - DTR-5.8
+    - DTR-5.9
+    - DTR-50.1
+    - DTR-50.2
+    - DTR-50.3
+    - DTR-50.4
+    - DTR-50.5
+    - DTR-50.6
+    - DTR-50.7
+    - DTR-6.6
+    - DTR-6.8
+    - DTR-6.9
+    - DTR-60.5
+    - DTR-60.6
+    - DTR-60.7
+    - DTR-7.6
+    - DTR-7.7
+    - DTR-7.8
+    - DTR-7.9
+    - DTR-70.1
+    - DTR-70.2
+    - DTR-70.3
+    - DTR-70.4
+    - DTR-70.6
+    - DTR-8.8
+    - DTR-8.9
+    - DTR-80.1
+    - DTR-80.2
+    - DTR-80.3
+    - DTR-9.9
+    - DTX-5.8
+    - DTX-5.9
+    - DTX-7.7
+    - DTX-7.8
+    - DTX-8.8
+    - DTX-8.9
+    - DTX-9.9
+    - HT-R693
+    - HT-R993
+    - HT-RC550
+    - HT-RC560
+    - HT-RC660
+    - PR-SC5507
+    - PR-SC5508
+    - PR-SC5509
+    - PR-SC5530
+    - PR-SC885
+    - PR-SC886
+    - TX-NA905
+    - TX-NA906
+    - TX-NA906X
+    - TX-NR1007
+    - TX-NR1008
+    - TX-NR1009
+    - TX-NR1010
+    - TX-NR1030
+    - TX-NR3007
+    - TX-NR3008
+    - TX-NR3009
+    - TX-NR3010
+    - TX-NR3030
+    - TX-NR414
+    - TX-NR5007
+    - TX-NR5008
+    - TX-NR5009
+    - TX-NR5010
+    - TX-NR509
+    - TX-NR515
+    - TX-NR515AE
+    - TX-NR525
+    - TX-NR535
+    - TX-NR545
+    - TX-NR579
+    - TX-NR609
+    - TX-NR616
+    - TX-NR616AE
+    - TX-NR626
+    - TX-NR636
+    - TX-NR646
+    - TX-NR708
+    - TX-NR709
+    - TX-NR717
+    - TX-NR727
+    - TX-NR737
+    - TX-NR747
+    - TX-NR807
+    - TX-NR808
+    - TX-NR809
+    - TX-NR818
+    - TX-NR818AE
+    - TX-NR828
+    - TX-NR838
+    - TX-NR905
+    - TX-NR906
+    - TX-NR929
+    - TX-RZ800
+    - TX-RZ900
+    - TX-SA706
+    - TX-SA805
+    - TX-SA806
+    - TX-SA806X
+    - TX-SA875
+    - TX-SA876
+    - TX-SR703
+    - TX-SR705
+    - TX-SR706
+    - TX-SR707
+    - TX-SR803
+    - TX-SR804
+    - TX-SR805
+    - TX-SR806
+    - TX-SR875
+    - TX-SR876
+    name: '1'
+  '10':
+    description: '10'
+    models: *id001
+    name: '10'
+  '2':
+    description: '2'
+    models: *id001
+    name: '2'
+  '3':
+    description: '3'
+    models: *id001
+    name: '3'
+  '4':
+    description: '4'
+    models: *id001
+    name: '4'
+  '5':
+    description: '5'
+    models: *id001
+    name: '5'
+  '6':
+    description: '6'
+    models: *id001
+    name: '6'
+  '7':
+    description: '7'
+    models: *id001
+    name: '7'
+  '8':
+    description: '8'
+    models: *id001
+    name: '8'
+  '9':
+    description: '9'
+    models: *id001
+    name: '9'
+  ABR:
+    description: A-B REPEAT
+    models: *id001
+    name: abr
+  ANGLE:
+    description: ANGLE
+    models: *id001
+    name: angle
+  ASCTG:
+    description: ASPECT(Toggle)
+    models: *id001
+    name: asctg
+  AUDIO:
+    description: AUDIO
+    models: *id001
+    name: audio
+  CDPCD:
+    description: CD CHAIN REPEAT
+    models: *id001
+    name: cdpcd
+  CLEAR:
+    description: CLEAR
+    models: *id001
+    name: clear
+  CONMEM:
+    description: CONDITION MEMORY
+    models: *id001
+    name: conmem
+  DISC.F:
+    description: DISC +
+    models: *id001
+    name: disc-f
+  DISC.R:
+    description: DISC -
+    models: *id001
+    name: disc-r
+  DISC1:
+    description: DISC1
+    models: *id001
+    name: disc1
+  DISC2:
+    description: DISC2
+    models: *id001
+    name: disc2
+  DISC3:
+    description: DISC3
+    models: *id001
+    name: disc3
+  DISC4:
+    description: DISC4
+    models: *id001
+    name: disc4
+  DISC5:
+    description: DISC5
+    models: *id001
+    name: disc5
+  DISC6:
+    description: DISC6
+    models: *id001
+    name: disc6
+  DISP:
+    description: DISPLAY
+    models: *id001
+    name: disp
+  DOWN:
+    description: DOWN
+    models: *id001
+    name: down
+  ENTER:
+    description: ENTER
+    models: *id001
+    name: enter
+  FF:
+    description: FF >>
+    models: *id001
+    name: ff
+  FOLDDN:
+    description: FOLDER DOWN
+    models: *id001
+    name: folddn
+  FOLDUP:
+    description: FOLDER UP
+    models: *id001
+    name: foldup
+  FUNMEM:
+    description: FUNCTION MEMORY
+    models: *id001
+    name: funmem
+  INIT:
+    description: Return to Factory Settings
+    models:
+    - DHC-40.1
+    - DHC-40.2
+    - DHC-60.5
+    - DHC-60.7
+    - DHC-80.1
+    - DHC-80.2
+    - DHC-80.3
+    - DHC-80.6
+    - DHC-9.9
+    - DTR-20.1
+    - DTR-20.2
+    - DTR-20.3
+    - DTR-20.4
+    - DTR-20.7
+    - DTR-30.1
+    - DTR-30.2
+    - DTR-30.3
+    - DTR-30.4
+    - DTR-30.5
+    - DTR-30.6
+    - DTR-30.7
+    - DTR-4.9
+    - DTR-40.1
+    - DTR-40.2
+    - DTR-40.3
+    - DTR-40.4
+    - DTR-40.5
+    - DTR-40.6
+    - DTR-40.7
+    - DTR-5.9
+    - DTR-50.1
+    - DTR-50.2
+    - DTR-50.3
+    - DTR-50.4
+    - DTR-50.5
+    - DTR-50.6
+    - DTR-50.7
+    - DTR-6.9
+    - DTR-60.5
+    - DTR-60.6
+    - DTR-60.7
+    - DTR-7.9
+    - DTR-70.1
+    - DTR-70.2
+    - DTR-70.3
+    - DTR-70.4
+    - DTR-70.6
+    - DTR-8.9
+    - DTR-80.1
+    - DTR-80.2
+    - DTR-80.3
+    - DTR-9.9
+    - DTX-5.9
+    - DTX-8.9
+    - DTX-9.9
+    - HT-R693
+    - HT-R993
+    - HT-RC550
+    - HT-RC560
+    - HT-RC660
+    - PR-SC5507
+    - PR-SC5508
+    - PR-SC5509
+    - PR-SC5530
+    - PR-SC886
+    - TX-NA906
+    - TX-NA906X
+    - TX-NR1007
+    - TX-NR1008
+    - TX-NR1009
+    - TX-NR1010
+    - TX-NR1030
+    - TX-NR3007
+    - TX-NR3008
+    - TX-NR3009
+    - TX-NR3010
+    - TX-NR3030
+    - TX-NR414
+    - TX-NR5007
+    - TX-NR5008
+    - TX-NR5009
+    - TX-NR5010
+    - TX-NR509
+    - TX-NR515
+    - TX-NR515AE
+    - TX-NR525
+    - TX-NR535
+    - TX-NR545
+    - TX-NR579
+    - TX-NR609
+    - TX-NR616
+    - TX-NR616AE
+    - TX-NR626
+    - TX-NR636
+    - TX-NR646
+    - TX-NR708
+    - TX-NR709
+    - TX-NR717
+    - TX-NR727
+    - TX-NR737
+    - TX-NR747
+    - TX-NR807
+    - TX-NR808
+    - TX-NR809
+    - TX-NR818
+    - TX-NR818AE
+    - TX-NR828
+    - TX-NR838
+    - TX-NR906
+    - TX-NR929
+    - TX-RZ800
+    - TX-RZ900
+    - TX-SA706
+    - TX-SA806
+    - TX-SA806X
+    - TX-SA876
+    - TX-SR706
+    - TX-SR707
+    - TX-SR806
+    - TX-SR876
+    name: init
+  LASTPLAY:
+    description: LAST PLAY
+    models: *id001
+    name: lastplay
+  LEFT:
+    description: LEFT
+    models: *id001
+    name: left
+  MEMORY:
+    description: MEMORY
+    models: *id001
+    name: memory
+  MENU:
+    description: MENU
+    models: *id001
+    name: menu
+  MSPDN:
+    description: MULTI SPEED DOWN
+    models: *id001
+    name: mspdn
+  MSPUP:
+    description: MULTI SPEED UP
+    models: *id001
+    name: mspup
+  OP/CL:
+    description: OPEN/CLOSE
+    models: *id001
+    name: op-cl
+  P.MODE:
+    description: PLAY MODE
+    models: *id001
+    name: p-mode
+  PAUSE:
+    description: PAUSE
+    models: *id001
+    name: pause
+  PCT:
+    description: PICTURE CONTROL
+    models: *id001
+    name: pct
+  PLAY:
+    description: PLAY
+    models: *id001
+    name: play
+  POWER:
+    description: POWER ON/OFF
+    models: *id001
+    name: power
+  PROGRE:
+    description: PROGRESSIVE
+    models: *id001
+    name: progre
+  PWROFF:
+    description: POWER OFF
+    models: *id001
+    name: pwroff
+  PWRON:
+    description: POWER ON
+    models: *id001
+    name: pwron
+  RANDOM:
+    description: RANDOM
+    models: *id001
+    name: random
+  REPEAT:
+    description: REPEAT
+    models: *id001
+    name: repeat
+  RETURN:
+    description: RETURN
+    models: *id001
+    name: return
+  REW:
+    description: REW <<
+    models: *id001
+    name: rew
+  RIGHT:
+    description: RIGHT
+    models: *id001
+    name: right
+  RSCTG:
+    description: RESOLUTION(Toggle)
+    models: *id001
+    name: rsctg
+  SEARCH:
+    description: SEARCH
+    models: *id001
+    name: search
+  SETUP:
+    description: SETUP
+    models: *id001
+    name: setup
+  SKIP.F:
+    description: '>>I'
+    models: *id001
+    name: skip-f
+  SKIP.R:
+    description: I<<
+    models: *id001
+    name: skip-r
+  SLOW.F:
+    description: SLOW
+    models: *id001
+    name: slow-f
+  SLOW.R:
+    description: SLOW BACK
+    models: *id001
+    name: slow-r
+  STEP.F:
+    description: STEP
+    models: *id001
+    name: step-f
+  STEP.R:
+    description: STEP BACK
+    models: *id001
+    name: step-r
+  STOP:
+    description: STOP
+    models: *id001
+    name: stop
+  SUBTITLE:
+    description: SUBTITLE
+    models: *id001
+    name: subtitle
+  SUBTON/OFF:
+    description: SUBTITLE ON/OFF
+    models: *id001
+    name: subton-off
+  TOPMENU:
+    description: TOPMENU
+    models: *id001
+    name: topmenu
+  UP:
+    description: UP
+    models: *id001
+    name: up
+  VDOFF:
+    description: VIDEO ON/OFF
+    models: *id001
+    name: vdoff
+  ZOOMDN:
+    description: ZOOM DOWN
+    models: *id001
+    name: zoomdn
+  ZOOMTG:
+    description: ZOOM
+    models: *id001
+    name: zoomtg
+  ZOOMUP:
+    description: ZOOM UP
+    models: *id001
+    name: zoomup

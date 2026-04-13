@@ -1,0 +1,38 @@
+description: '[e-onkyo] Download Contents Information'
+name: e-onkyo-download-contents-information
+values:
+  CANCEL:
+    description: Cancel Download Contents Information
+    models:
+    - DTR-8.2
+    - DTR-9.1
+    - RDC-7
+    - TX-DS898
+    - TX-DS989
+    name: cancel
+  CHECKING:
+    description: Download contents information checking
+    models: []
+    name: checking
+  CMP:
+    description: Complete download contents information
+    models: []
+    name: cmp
+  Ezz:
+    description: "zz : Error Code\n\u201D01\u201D : No Information\n\u201D02\u201D\
+      \ : Network Error\n\u201D03\u201D : File system Error\n\u201D04\u201D : Storage\
+      \ Full Error\n\u201D05\u201D : Device Authentication Key Error"
+    models: []
+    name: ezz
+  QSTN:
+    description: gets The Download Contents Information
+    models: []
+    name: query
+  REQ:
+    description: Request Download Contents Information
+    models: []
+    name: req
+  STEADY:
+    description: Download contents information steadied
+    models: []
+    name: steady

@@ -1,0 +1,99 @@
+description: HDMI 4K/8K Signal Format Command
+name: hdmi-4k-8k-signal-format
+values:
+  '00':
+    description: sets HDMI 4K/8K Signal Format:4K Standard
+    models: &id001
+    - DRC-R1
+    - DRC-R1.1
+    - DRC-R1.3
+    - DRX-2.1
+    - DRX-2.3
+    - DRX-2.4
+    - DRX-3.1
+    - DRX-3.2
+    - DRX-3.3
+    - DRX-3.4
+    - DRX-4.2
+    - DRX-4.3
+    - DRX-5.2
+    - DRX-5.3
+    - DRX-5.4
+    - DRX-7
+    - DRX-7.1
+    - DRX-7.3
+    - DRX-8.4
+    - DRX-R1
+    - DRX-R1.1
+    - DRX-R1.3
+    - DTM-7
+    - DTM-7.4
+    - PR-RZ5100
+    - TX-8270
+    - TX-8390
+    - TX-8470
+    - TX-NR474
+    - TX-NR5100
+    - TX-NR575
+    - TX-NR575E
+    - TX-NR585
+    - TX-NR595
+    - TX-NR6050
+    - TX-NR6100
+    - TX-NR676
+    - TX-NR676E
+    - TX-NR686
+    - TX-NR696
+    - TX-NR7100
+    - TX-NR777
+    - TX-NR787
+    - TX-NR797
+    - TX-RZ1100
+    - TX-RZ30
+    - TX-RZ3100
+    - TX-RZ3400
+    - TX-RZ50
+    - TX-RZ620
+    - TX-RZ630
+    - TX-RZ70
+    - TX-RZ720
+    - TX-RZ730
+    - TX-RZ740
+    - TX-RZ820
+    - TX-RZ830
+    - TX-RZ840
+    - TX-RZ920
+    name: standard
+  '01':
+    description: sets HDMI 4K/8K Signal Format:4K Enhanced
+    models: *id001
+    name: enhanced
+  '02':
+    description: sets HDMI 4K/8K Signal Format:8K Standard
+    models: &id002
+    - DRX-2.4
+    - DRX-3.4
+    - DRX-5.4
+    - DRX-8.4
+    - DTM-7.4
+    - TX-8470
+    - TX-NR5100
+    - TX-NR6050
+    - TX-NR6100
+    - TX-NR7100
+    - TX-RZ30
+    - TX-RZ50
+    - TX-RZ70
+    name: standard
+  '03':
+    description: sets HDMI 4K/8K Signal Format:8K Enhanced
+    models: *id002
+    name: enhanced
+  QSTN:
+    description: gets HDMI 4K/8K Signal Format Status
+    models: *id001
+    name: query
+  UP:
+    description: sets HDMI 4K/8K Signal Format Wrap-Around Up
+    models: *id001
+    name: up

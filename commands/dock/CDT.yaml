@@ -1,0 +1,31 @@
+description: DAT Recorder Operation Command
+name: dat-recorder
+values:
+  FF:
+    description: FF >>
+    models: []
+    name: ff
+  PLAY:
+    description: PLAY
+    models: []
+    name: play
+  RC/PAU:
+    description: REC/PAUSE
+    models: []
+    name: rc-pau
+  REW:
+    description: REW <<
+    models: []
+    name: rew
+  SKIP.F:
+    description: '>>I'
+    models: []
+    name: skip-f
+  SKIP.R:
+    description: I<<
+    models: []
+    name: skip-r
+  STOP:
+    description: STOP
+    models: []
+    name: stop

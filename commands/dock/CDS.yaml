@@ -1,0 +1,244 @@
+description: Command for Docking Station via RI
+name: command-for-docking-station-via-ri
+values:
+  ALBUM+:
+    description: ALBUM UP Key
+    models: &id001
+    - DHC-40.1
+    - DHC-40.2
+    - DHC-60.5
+    - DHC-60.7
+    - DHC-80.1
+    - DHC-80.2
+    - DHC-80.3
+    - DHC-80.6
+    - DHC-9.9
+    - DTC-9.8
+    - DTR-20.1
+    - DTR-20.2
+    - DTR-20.3
+    - DTR-20.4
+    - DTR-20.7
+    - DTR-30.1
+    - DTR-30.2
+    - DTR-30.3
+    - DTR-30.4
+    - DTR-30.5
+    - DTR-30.6
+    - DTR-30.7
+    - DTR-4.6
+    - DTR-4.9
+    - DTR-40.1
+    - DTR-40.2
+    - DTR-40.3
+    - DTR-40.4
+    - DTR-40.5
+    - DTR-40.6
+    - DTR-40.7
+    - DTR-5.6
+    - DTR-5.8
+    - DTR-5.9
+    - DTR-50.1
+    - DTR-50.2
+    - DTR-50.3
+    - DTR-50.4
+    - DTR-50.5
+    - DTR-50.6
+    - DTR-50.7
+    - DTR-6.6
+    - DTR-6.8
+    - DTR-6.9
+    - DTR-60.5
+    - DTR-60.6
+    - DTR-60.7
+    - DTR-7.6
+    - DTR-7.7
+    - DTR-7.8
+    - DTR-7.9
+    - DTR-70.1
+    - DTR-70.2
+    - DTR-70.3
+    - DTR-70.4
+    - DTR-70.6
+    - DTR-8.8
+    - DTR-8.9
+    - DTR-80.1
+    - DTR-80.2
+    - DTR-80.3
+    - DTR-9.9
+    - DTX-5.8
+    - DTX-5.9
+    - DTX-7.7
+    - DTX-7.8
+    - DTX-8.8
+    - DTX-8.9
+    - DTX-9.9
+    - HT-R693
+    - HT-R993
+    - HT-RC550
+    - HT-RC560
+    - HT-RC660
+    - PR-SC5507
+    - PR-SC5508
+    - PR-SC5509
+    - PR-SC5530
+    - PR-SC885
+    - PR-SC886
+    - TX-NA905
+    - TX-NA906
+    - TX-NA906X
+    - TX-NR1007
+    - TX-NR1008
+    - TX-NR1009
+    - TX-NR1010
+    - TX-NR1030
+    - TX-NR3007
+    - TX-NR3008
+    - TX-NR3009
+    - TX-NR3010
+    - TX-NR3030
+    - TX-NR414
+    - TX-NR5007
+    - TX-NR5008
+    - TX-NR5009
+    - TX-NR5010
+    - TX-NR509
+    - TX-NR515
+    - TX-NR515AE
+    - TX-NR525
+    - TX-NR535
+    - TX-NR545
+    - TX-NR579
+    - TX-NR609
+    - TX-NR616
+    - TX-NR616AE
+    - TX-NR626
+    - TX-NR636
+    - TX-NR646
+    - TX-NR708
+    - TX-NR709
+    - TX-NR717
+    - TX-NR727
+    - TX-NR737
+    - TX-NR747
+    - TX-NR807
+    - TX-NR808
+    - TX-NR809
+    - TX-NR818
+    - TX-NR818AE
+    - TX-NR828
+    - TX-NR838
+    - TX-NR905
+    - TX-NR906
+    - TX-NR929
+    - TX-RZ800
+    - TX-RZ900
+    - TX-SA706
+    - TX-SA805
+    - TX-SA806
+    - TX-SA806X
+    - TX-SA875
+    - TX-SA876
+    - TX-SR703
+    - TX-SR705
+    - TX-SR706
+    - TX-SR707
+    - TX-SR803
+    - TX-SR804
+    - TX-SR805
+    - TX-SR806
+    - TX-SR875
+    - TX-SR876
+    name: album
+  ALBUM-:
+    description: ALBUM DONW Key
+    models: *id001
+    name: album
+  BLIGHT:
+    description: BACKLIGHT Key
+    models: *id001
+    name: blight
+  CHAPT+:
+    description: CHAPTER UP Key
+    models: *id001
+    name: chapt
+  CHAPT-:
+    description: CHAPTER DOWN Key
+    models: *id001
+    name: chapt
+  DOWN:
+    description: CURSOR DOWN Key
+    models: *id001
+    name: down
+  ENTER:
+    description: SELECT Key
+    models: *id001
+    name: enter
+  FF:
+    description: FF Key
+    models: *id001
+    name: ff
+  MENU:
+    description: MENU Key
+    models: *id001
+    name: menu
+  MUTE:
+    description: MUTE Key
+    models: *id001
+    name: mute
+  PAUSE:
+    description: PAUSE Key
+    models: *id001
+    name: pause
+  PLIST+:
+    description: PLAYLIST UP Key
+    models: *id001
+    name: plist
+  PLIST-:
+    description: PLAYLIST DOWN Key
+    models: *id001
+    name: plist
+  PLY/PAU:
+    description: PLAY/PAUSE Key
+    models: *id001
+    name: ply-pau
+  PLY/RES:
+    description: PLAY/RESUME Key
+    models: *id001
+    name: ply-res
+  PWROFF:
+    description: sets Dock Standby
+    models: *id001
+    name: standby
+  PWRON:
+    description: sets Dock On
+    models: *id001
+    name: 'on'
+  RANDOM:
+    description: SHUFFLE Key
+    models: *id001
+    name: random
+  REPEAT:
+    description: REPEAT Key
+    models: *id001
+    name: repeat
+  REW:
+    description: FR Key
+    models: *id001
+    name: rew
+  SKIP.F:
+    description: TRACK UP Key
+    models: *id001
+    name: skip-f
+  SKIP.R:
+    description: TRACK DOWN Key
+    models: *id001
+    name: skip-r
+  STOP:
+    description: STOP Key
+    models: *id001
+    name: stop
+  UP:
+    description: CUSOR UP Key
+    models: *id001
+    name: up

@@ -1,0 +1,61 @@
+description: iPod Play Status (Universal Port Dock Only)
+name: ipod-play-status
+values:
+  QSTN:
+    description: gets the iPod Play Status
+    models: &id001
+    - DHC-40.1
+    - DHC-40.2
+    - DHC-80.1
+    - DHC-80.2
+    - DHC-80.3
+    - DTR-20.1
+    - DTR-20.2
+    - DTR-20.3
+    - DTR-30.1
+    - DTR-30.2
+    - DTR-30.3
+    - DTR-40.1
+    - DTR-40.2
+    - DTR-40.3
+    - DTR-50.1
+    - DTR-50.2
+    - DTR-50.3
+    - DTR-70.1
+    - DTR-70.2
+    - DTR-70.3
+    - DTR-80.1
+    - DTR-80.2
+    - DTR-80.3
+    - PR-SC5507
+    - PR-SC5508
+    - PR-SC5509
+    - TX-NR1007
+    - TX-NR1008
+    - TX-NR1009
+    - TX-NR3007
+    - TX-NR3008
+    - TX-NR3009
+    - TX-NR5007
+    - TX-NR5008
+    - TX-NR5009
+    - TX-NR509
+    - TX-NR579
+    - TX-NR609
+    - TX-NR708
+    - TX-NR709
+    - TX-NR807
+    - TX-NR808
+    - TX-NR809
+    - TX-SR707
+    name: query
+  prs:
+    description: 'iPod Play Status (3 letters)
+
+      p -> Play Status "S" STOP, "P" Play, "p" Pause, "F" FF, "R" FR
+
+      r -> Repeat Status "-" no Repeat, "R" All Repeat, "1" Repeat 1,
+
+      s -> Shuffle Status "-" no Shuffle, "S" Shuffle, "A" Album Shuffle'
+    models: *id001
+    name: prs

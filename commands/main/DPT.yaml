@@ -1,0 +1,11 @@
+description: DAB Program Type Info
+name: dab-program-type-info
+values:
+  QSTN:
+    description: gets DAB Program Type
+    models: []
+    name: query
+  '{xx}{xx}{xx}{xx}{xx}{xx}{xx}{xx}':
+    description: DAB Program Type (16 digits)
+    models: []
+    name: xx-xx-xx-xx-xx-xx-xx-xx

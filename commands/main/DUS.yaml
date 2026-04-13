@@ -1,0 +1,45 @@
+description: Device UI Status Command
+name: device-ui-status
+values:
+  QSTN:
+    description: gets the Device UI Status
+    models: &id001
+    - DRX-2.4
+    - DRX-3.4
+    - DRX-5.4
+    - DRX-8.4
+    - DTM-7.4
+    - TX-8470
+    - TX-NR5100
+    - TX-NR6050
+    - TX-NR6100
+    - TX-NR7100
+    - TX-RZ30
+    - TX-RZ50
+    - TX-RZ70
+    name: query
+  '{xx}ss':
+    description: "Transition to the specified display\nxxss: Device Status\n     \
+      \  SS--: Sound field correction system selection\n       DRMM: Dirac Mesurement\n\
+      \       DRSP; Dirac Speaker Setting\n       DRCA: Dirac Cancel \n       DRCM:\
+      \ Dirac Complete"
+    models:
+    - DRX-3.4
+    - DRX-5.4
+    - DRX-8.4
+    - DTM-7.4
+    - TX-8470
+    - TX-NR7100
+    - TX-RZ30
+    - TX-RZ50
+    - TX-RZ70
+    name: xx-ss
+  '{xx}ssm':
+    description: "xxss: Device UI Status\n       NM--: Normal\n       IS--: Initia\
+      \ Setup\n       SS--: Sound field correction system selection\n       DRMM:\
+      \ Dirac Mesurement\n       DRSP: Dirac Speaker Setting\n       DRCA: Dirac Cancel\
+      \ \n       DRCM: Dirac Complete\n       DRPR: Dirac Processing\n       MS--:\
+      \ MCACC/AccuEQ Mesurement\nm: Microphone Status\n      0 : removal \n      1:\
+      \  insertion"
+    models: *id001
+    name: xx-ssm

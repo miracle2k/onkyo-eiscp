@@ -1,0 +1,9 @@
+description: NET/USB Add Favorite List in List View
+name: usb-add-favorite-list-in-list-view
+values:
+  '{xx}{xx}':
+    description: 'Add Favorite List in List View (from Network Control Only)
+
+      xxxx -> index number (0000-FFFF : 1st to 65536th Item [4 HEX digits] )'
+    models: []
+    name: xx-xx

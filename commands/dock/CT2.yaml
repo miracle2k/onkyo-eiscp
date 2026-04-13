@@ -1,0 +1,68 @@
+description: TAPE2(B) Operation Command
+name: tape2-b
+values:
+  FF:
+    description: FF >>
+    models: &id001
+    - DTC-9.8
+    - DTR-4.6
+    - DTR-5.6
+    - DTR-5.8
+    - DTR-6.6
+    - DTR-6.8
+    - DTR-7.6
+    - DTR-7.7
+    - DTR-7.8
+    - DTR-8.8
+    - DTX-5.8
+    - DTX-7.7
+    - DTX-7.8
+    - DTX-8.8
+    - PR-SC885
+    - TX-NA905
+    - TX-NR905
+    - TX-SA805
+    - TX-SA875
+    - TX-SR703
+    - TX-SR705
+    - TX-SR803
+    - TX-SR804
+    - TX-SR805
+    - TX-SR875
+    name: ff
+  OP/CL:
+    description: OPEN/CLOSE
+    models: *id001
+    name: op-cl
+  PLAY.F:
+    description: PLAY >
+    models: *id001
+    name: play-f
+  PLAY.R:
+    description: PLAY <
+    models: *id001
+    name: play-r
+  RC/PAU:
+    description: REC/PAUSE
+    models: *id001
+    name: rc-pau
+  REC:
+    description: REC
+    models: *id001
+    name: rec
+  REW:
+    description: REW <<
+    models: *id001
+    name: rew
+  SKIP.F:
+    description: '>>I'
+    models: *id001
+    name: skip-f
+  SKIP.R:
+    description: I<<
+    models: *id001
+    name: skip-r
+  STOP:
+    description: STOP
+    models: *id001
+    name: stop
