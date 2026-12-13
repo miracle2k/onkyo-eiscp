@@ -371,6 +371,8 @@ class eISCP(object):
         self.port = port
         self._info = None
         self._nri = None
+        # Bytes received but not yet returned as a complete message.
+        self._recv_buffer = b''
 
         self.command_socket = None
 
@@ -485,6 +487,7 @@ class eISCP(object):
         except:
             pass
         self.command_socket = None
+        self._recv_buffer = b''
 
     def __enter__(self):
         self._ensure_socket_connected()
@@ -509,17 +512,48 @@ class eISCP(object):
         """
         self._ensure_socket_connected()
 
-        ready = select.select([self.command_socket], [], [], timeout or 0)
-        if ready[0]:
-            header_bytes = self.command_socket.recv(16)
-            header = eISCPPacket.parse_header(header_bytes)
-            body = b''
-            while len(body) < header.data_size:
-                ready = select.select([self.command_socket], [], [], timeout or 0)
-                if not ready[0]:
-                    return None
-                body += self.command_socket.recv(header.data_size - len(body))
+        # TCP does not preserve message boundaries: a recv() may return
+        # part of a header, part of a body, or several messages. Keep
+        # unread bytes in a buffer and only return complete messages, so
+        # a message that is still arriving when we time out is not lost.
+        deadline = time.time() + (timeout or 0)
+        while True:
+            message = self._take_message()
+            if message is not None:
+                return message
+            wait = max(deadline - time.time(), 0)
+            ready = select.select([self.command_socket], [], [], wait)
+            if not ready[0]:
+                return None
+            data = self.command_socket.recv(4096)
+            if not data:
+                self.disconnect()
+                raise socket.error('The receiver closed the connection.')
+            self._recv_buffer += data
+
+    def _take_message(self):
+        """Remove the first complete message from the receive buffer and
+        return it, or return ``None`` if there is no complete message yet.
+        """
+        while len(self._recv_buffer) >= 16:
+            magic, header_size, data_size = struct.unpack_from(
+                '! 4s I I', self._recv_buffer)
+            if magic != b'ISCP' or header_size != 16:
+                # Out of step with the stream; skip to the next header.
+                start = self._recv_buffer.find(b'ISCP', 1)
+                if start < 0:
+                    # Keep a possible partial magic at the end.
+                    self._recv_buffer = self._recv_buffer[-3:]
+                else:
+                    self._recv_buffer = self._recv_buffer[start:]
+                continue
+            end = header_size + data_size
+            if len(self._recv_buffer) < end:
+                return None
+            body = self._recv_buffer[header_size:end]
+            self._recv_buffer = self._recv_buffer[end:]
             return ISCPMessage.parse(body.decode())
+        return None
 
     def raw(self, iscp_message):
         """Send a low-level ISCP message, like ``MVL50``, and wait
